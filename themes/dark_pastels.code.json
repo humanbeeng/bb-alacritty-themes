@@ -1,0 +1,143 @@
+{
+  "name": "Alacritty Dark Pastels",
+  "type": "dark",
+  "colors": {
+    "editor.background": "#2c2c2c",
+    "editor.foreground": "#dcdccc",
+    "editorLineNumber.foreground": "#709080",
+    "gitDecoration.addedResourceForeground": "#60b48a",
+    "gitDecoration.deletedResourceForeground": "#dca3a3",
+    "gitDecoration.modifiedResourceForeground": "#9ab8d7",
+    "terminal.ansiBlack": "#3f3f3f",
+    "terminal.ansiBrightBlack": "#709080",
+    "terminal.ansiRed": "#705050",
+    "terminal.ansiBrightRed": "#dca3a3",
+    "terminal.ansiGreen": "#60b48a",
+    "terminal.ansiBrightGreen": "#72d5a3",
+    "terminal.ansiYellow": "#dfaf8f",
+    "terminal.ansiBrightYellow": "#f0dfaf",
+    "terminal.ansiBlue": "#9ab8d7",
+    "terminal.ansiBrightBlue": "#94bff3",
+    "terminal.ansiMagenta": "#dc8cc3",
+    "terminal.ansiBrightMagenta": "#ec93d3",
+    "terminal.ansiCyan": "#8cd0d3",
+    "terminal.ansiBrightCyan": "#93e0e3",
+    "terminal.ansiWhite": "#dcdccc",
+    "terminal.ansiBrightWhite": "#ffffff"
+  },
+  "tokenColors": [
+    {
+      "settings": {
+        "foreground": "#dcdccc",
+        "background": "#2c2c2c"
+      }
+    },
+    {
+      "scope": [
+        "comment",
+        "punctuation.definition.comment"
+      ],
+      "settings": {
+        "foreground": "#709080",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "string",
+        "string.quoted",
+        "string.template",
+        "markup.inserted"
+      ],
+      "settings": {
+        "foreground": "#60b48a"
+      }
+    },
+    {
+      "scope": [
+        "constant.numeric",
+        "constant.language",
+        "constant.character",
+        "constant.other",
+        "entity.other.attribute-name"
+      ],
+      "settings": {
+        "foreground": "#dfaf8f"
+      }
+    },
+    {
+      "scope": [
+        "keyword",
+        "keyword.control",
+        "storage",
+        "storage.type",
+        "storage.modifier"
+      ],
+      "settings": {
+        "foreground": "#dc8cc3"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function",
+        "support.function",
+        "meta.function-call",
+        "markup.changed"
+      ],
+      "settings": {
+        "foreground": "#9ab8d7"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type",
+        "entity.name.class",
+        "support.type",
+        "support.class",
+        "entity.other.inherited-class",
+        "markup.underline.link"
+      ],
+      "settings": {
+        "foreground": "#8cd0d3"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.tag",
+        "variable.language",
+        "markup.deleted",
+        "invalid"
+      ],
+      "settings": {
+        "foreground": "#dca3a3"
+      }
+    },
+    {
+      "scope": [
+        "markup.heading"
+      ],
+      "settings": {
+        "foreground": "#9ab8d7",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "scope": [
+        "markup.bold"
+      ],
+      "settings": {
+        "foreground": "#dcdccc",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "scope": [
+        "markup.italic"
+      ],
+      "settings": {
+        "foreground": "#dcdccc",
+        "fontStyle": "italic"
+      }
+    }
+  ]
+}

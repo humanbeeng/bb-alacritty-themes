@@ -1,0 +1,1837 @@
+{
+  "name": "bb-plugin-alacritty-themes",
+  "version": "0.1.0",
+  "type": "module",
+  "keywords": [
+    "bb-plugin"
+  ],
+  "engines": {
+    "bb": ">=0.51",
+    "bbPluginSdk": ">=0.6.216"
+  },
+  "bb": {
+    "name": "Alacritty Themes",
+    "description": "Pick any alacritty-theme palette for the whole bb app, code blocks and diffs included.",
+    "branding": {
+      "icon": "Palette"
+    },
+    "server": "./server.ts",
+    "skills": [],
+    "themes": [
+      {
+        "id": "12-bit_rainbow",
+        "name": "12-bit Rainbow",
+        "description": "Alacritty: dark",
+        "css": "./themes/12-bit_rainbow.css",
+        "codeTheme": {
+          "dark": "./themes/12-bit_rainbow.code.json",
+          "light": "./themes/12-bit_rainbow.code.json"
+        }
+      },
+      {
+        "id": "acme",
+        "name": "Acme",
+        "description": "Alacritty: light",
+        "css": "./themes/acme.css",
+        "codeTheme": {
+          "dark": "./themes/acme.code.json",
+          "light": "./themes/acme.code.json"
+        }
+      },
+      {
+        "id": "afterglow",
+        "name": "Afterglow",
+        "description": "Alacritty: dark",
+        "css": "./themes/afterglow.css",
+        "codeTheme": {
+          "dark": "./themes/afterglow.code.json",
+          "light": "./themes/afterglow.code.json"
+        }
+      },
+      {
+        "id": "alabaster",
+        "name": "Alabaster",
+        "description": "Alacritty: light",
+        "css": "./themes/alabaster.css",
+        "codeTheme": {
+          "dark": "./themes/alabaster.code.json",
+          "light": "./themes/alabaster.code.json"
+        }
+      },
+      {
+        "id": "alabaster_dark",
+        "name": "Alabaster Dark",
+        "description": "Alacritty: dark",
+        "css": "./themes/alabaster_dark.css",
+        "codeTheme": {
+          "dark": "./themes/alabaster_dark.code.json",
+          "light": "./themes/alabaster_dark.code.json"
+        }
+      },
+      {
+        "id": "alacritty_0_12",
+        "name": "Alacritty 0 12",
+        "description": "Alacritty: dark",
+        "css": "./themes/alacritty_0_12.css",
+        "codeTheme": {
+          "dark": "./themes/alacritty_0_12.code.json",
+          "light": "./themes/alacritty_0_12.code.json"
+        }
+      },
+      {
+        "id": "andromeda",
+        "name": "Andromeda",
+        "description": "Alacritty: dark",
+        "css": "./themes/andromeda.css",
+        "codeTheme": {
+          "dark": "./themes/andromeda.code.json",
+          "light": "./themes/andromeda.code.json"
+        }
+      },
+      {
+        "id": "argonaut",
+        "name": "Argonaut",
+        "description": "Alacritty: dark",
+        "css": "./themes/argonaut.css",
+        "codeTheme": {
+          "dark": "./themes/argonaut.code.json",
+          "light": "./themes/argonaut.code.json"
+        }
+      },
+      {
+        "id": "ashes_dark",
+        "name": "Ashes Dark",
+        "description": "Alacritty: dark",
+        "css": "./themes/ashes_dark.css",
+        "codeTheme": {
+          "dark": "./themes/ashes_dark.code.json",
+          "light": "./themes/ashes_dark.code.json"
+        }
+      },
+      {
+        "id": "ashes_light",
+        "name": "Ashes Light",
+        "description": "Alacritty: light",
+        "css": "./themes/ashes_light.css",
+        "codeTheme": {
+          "dark": "./themes/ashes_light.code.json",
+          "light": "./themes/ashes_light.code.json"
+        }
+      },
+      {
+        "id": "aura",
+        "name": "Aura",
+        "description": "Alacritty: dark",
+        "css": "./themes/aura.css",
+        "codeTheme": {
+          "dark": "./themes/aura.code.json",
+          "light": "./themes/aura.code.json"
+        }
+      },
+      {
+        "id": "autumn",
+        "name": "Autumn",
+        "description": "Alacritty: dark",
+        "css": "./themes/autumn.css",
+        "codeTheme": {
+          "dark": "./themes/autumn.code.json",
+          "light": "./themes/autumn.code.json"
+        }
+      },
+      {
+        "id": "ayu_dark",
+        "name": "Ayu Dark",
+        "description": "Alacritty: dark",
+        "css": "./themes/ayu_dark.css",
+        "codeTheme": {
+          "dark": "./themes/ayu_dark.code.json",
+          "light": "./themes/ayu_dark.code.json"
+        }
+      },
+      {
+        "id": "ayu_light",
+        "name": "Ayu Light",
+        "description": "Alacritty: light",
+        "css": "./themes/ayu_light.css",
+        "codeTheme": {
+          "dark": "./themes/ayu_light.code.json",
+          "light": "./themes/ayu_light.code.json"
+        }
+      },
+      {
+        "id": "ayu_mirage",
+        "name": "Ayu Mirage",
+        "description": "Alacritty: dark",
+        "css": "./themes/ayu_mirage.css",
+        "codeTheme": {
+          "dark": "./themes/ayu_mirage.code.json",
+          "light": "./themes/ayu_mirage.code.json"
+        }
+      },
+      {
+        "id": "azu",
+        "name": "Azu",
+        "description": "Alacritty: dark",
+        "css": "./themes/azu.css",
+        "codeTheme": {
+          "dark": "./themes/azu.code.json",
+          "light": "./themes/azu.code.json"
+        }
+      },
+      {
+        "id": "baitong",
+        "name": "Baitong",
+        "description": "Alacritty: dark",
+        "css": "./themes/baitong.css",
+        "codeTheme": {
+          "dark": "./themes/baitong.code.json",
+          "light": "./themes/baitong.code.json"
+        }
+      },
+      {
+        "id": "base16_default_dark",
+        "name": "Base16 Default Dark",
+        "description": "Alacritty: dark",
+        "css": "./themes/base16_default_dark.css",
+        "codeTheme": {
+          "dark": "./themes/base16_default_dark.code.json",
+          "light": "./themes/base16_default_dark.code.json"
+        }
+      },
+      {
+        "id": "blood_moon",
+        "name": "Blood Moon",
+        "description": "Alacritty: dark",
+        "css": "./themes/blood_moon.css",
+        "codeTheme": {
+          "dark": "./themes/blood_moon.code.json",
+          "light": "./themes/blood_moon.code.json"
+        }
+      },
+      {
+        "id": "bluish",
+        "name": "Bluish",
+        "description": "Alacritty: dark",
+        "css": "./themes/bluish.css",
+        "codeTheme": {
+          "dark": "./themes/bluish.code.json",
+          "light": "./themes/bluish.code.json"
+        }
+      },
+      {
+        "id": "breeze",
+        "name": "Breeze",
+        "description": "Alacritty: dark",
+        "css": "./themes/breeze.css",
+        "codeTheme": {
+          "dark": "./themes/breeze.code.json",
+          "light": "./themes/breeze.code.json"
+        }
+      },
+      {
+        "id": "campbell",
+        "name": "Campbell",
+        "description": "Alacritty: dark",
+        "css": "./themes/campbell.css",
+        "codeTheme": {
+          "dark": "./themes/campbell.code.json",
+          "light": "./themes/campbell.code.json"
+        }
+      },
+      {
+        "id": "carbonfox",
+        "name": "Carbonfox",
+        "description": "Alacritty: dark",
+        "css": "./themes/carbonfox.css",
+        "codeTheme": {
+          "dark": "./themes/carbonfox.code.json",
+          "light": "./themes/carbonfox.code.json"
+        }
+      },
+      {
+        "id": "catppuccin-alacritty",
+        "name": "Catppuccin",
+        "description": "Alacritty: dark",
+        "css": "./themes/catppuccin-alacritty.css",
+        "codeTheme": {
+          "dark": "./themes/catppuccin-alacritty.code.json",
+          "light": "./themes/catppuccin-alacritty.code.json"
+        }
+      },
+      {
+        "id": "catppuccin_frappe",
+        "name": "Catppuccin Frappe",
+        "description": "Alacritty: dark",
+        "css": "./themes/catppuccin_frappe.css",
+        "codeTheme": {
+          "dark": "./themes/catppuccin_frappe.code.json",
+          "light": "./themes/catppuccin_frappe.code.json"
+        }
+      },
+      {
+        "id": "catppuccin_latte",
+        "name": "Catppuccin Latte",
+        "description": "Alacritty: light",
+        "css": "./themes/catppuccin_latte.css",
+        "codeTheme": {
+          "dark": "./themes/catppuccin_latte.code.json",
+          "light": "./themes/catppuccin_latte.code.json"
+        }
+      },
+      {
+        "id": "catppuccin_macchiato",
+        "name": "Catppuccin Macchiato",
+        "description": "Alacritty: dark",
+        "css": "./themes/catppuccin_macchiato.css",
+        "codeTheme": {
+          "dark": "./themes/catppuccin_macchiato.code.json",
+          "light": "./themes/catppuccin_macchiato.code.json"
+        }
+      },
+      {
+        "id": "catppuccin_mocha",
+        "name": "Catppuccin Mocha",
+        "description": "Alacritty: dark",
+        "css": "./themes/catppuccin_mocha.css",
+        "codeTheme": {
+          "dark": "./themes/catppuccin_mocha.code.json",
+          "light": "./themes/catppuccin_mocha.code.json"
+        }
+      },
+      {
+        "id": "challenger_deep",
+        "name": "Challenger Deep",
+        "description": "Alacritty: dark",
+        "css": "./themes/challenger_deep.css",
+        "codeTheme": {
+          "dark": "./themes/challenger_deep.code.json",
+          "light": "./themes/challenger_deep.code.json"
+        }
+      },
+      {
+        "id": "chicago95",
+        "name": "Chicago95",
+        "description": "Alacritty: dark",
+        "css": "./themes/chicago95.css",
+        "codeTheme": {
+          "dark": "./themes/chicago95.code.json",
+          "light": "./themes/chicago95.code.json"
+        }
+      },
+      {
+        "id": "citylights",
+        "name": "Citylights",
+        "description": "Alacritty: dark",
+        "css": "./themes/citylights.css",
+        "codeTheme": {
+          "dark": "./themes/citylights.code.json",
+          "light": "./themes/citylights.code.json"
+        }
+      },
+      {
+        "id": "cobalt2",
+        "name": "Cobalt2",
+        "description": "Alacritty: dark",
+        "css": "./themes/cobalt2.css",
+        "codeTheme": {
+          "dark": "./themes/cobalt2.code.json",
+          "light": "./themes/cobalt2.code.json"
+        }
+      },
+      {
+        "id": "cyber_punk_neon",
+        "name": "Cyber Punk Neon",
+        "description": "Alacritty: dark",
+        "css": "./themes/cyber_punk_neon.css",
+        "codeTheme": {
+          "dark": "./themes/cyber_punk_neon.code.json",
+          "light": "./themes/cyber_punk_neon.code.json"
+        }
+      },
+      {
+        "id": "dark_pastels",
+        "name": "Dark Pastels",
+        "description": "Alacritty: dark",
+        "css": "./themes/dark_pastels.css",
+        "codeTheme": {
+          "dark": "./themes/dark_pastels.code.json",
+          "light": "./themes/dark_pastels.code.json"
+        }
+      },
+      {
+        "id": "dark_plus",
+        "name": "Dark Plus",
+        "description": "Alacritty: dark",
+        "css": "./themes/dark_plus.css",
+        "codeTheme": {
+          "dark": "./themes/dark_plus.code.json",
+          "light": "./themes/dark_plus.code.json"
+        }
+      },
+      {
+        "id": "dark_pride",
+        "name": "Dark Pride",
+        "description": "Alacritty: dark",
+        "css": "./themes/dark_pride.css",
+        "codeTheme": {
+          "dark": "./themes/dark_pride.code.json",
+          "light": "./themes/dark_pride.code.json"
+        }
+      },
+      {
+        "id": "dawnfox",
+        "name": "Dawnfox",
+        "description": "Alacritty: light",
+        "css": "./themes/dawnfox.css",
+        "codeTheme": {
+          "dark": "./themes/dawnfox.code.json",
+          "light": "./themes/dawnfox.code.json"
+        }
+      },
+      {
+        "id": "dayfox",
+        "name": "Dayfox",
+        "description": "Alacritty: light",
+        "css": "./themes/dayfox.css",
+        "codeTheme": {
+          "dark": "./themes/dayfox.code.json",
+          "light": "./themes/dayfox.code.json"
+        }
+      },
+      {
+        "id": "deep_space",
+        "name": "Deep Space",
+        "description": "Alacritty: dark",
+        "css": "./themes/deep_space.css",
+        "codeTheme": {
+          "dark": "./themes/deep_space.code.json",
+          "light": "./themes/deep_space.code.json"
+        }
+      },
+      {
+        "id": "doom_one",
+        "name": "Doom One",
+        "description": "Alacritty: dark",
+        "css": "./themes/doom_one.css",
+        "codeTheme": {
+          "dark": "./themes/doom_one.code.json",
+          "light": "./themes/doom_one.code.json"
+        }
+      },
+      {
+        "id": "dracula-alacritty",
+        "name": "Dracula",
+        "description": "Alacritty: dark",
+        "css": "./themes/dracula-alacritty.css",
+        "codeTheme": {
+          "dark": "./themes/dracula-alacritty.code.json",
+          "light": "./themes/dracula-alacritty.code.json"
+        }
+      },
+      {
+        "id": "dracula_plus",
+        "name": "Dracula Plus",
+        "description": "Alacritty: dark",
+        "css": "./themes/dracula_plus.css",
+        "codeTheme": {
+          "dark": "./themes/dracula_plus.code.json",
+          "light": "./themes/dracula_plus.code.json"
+        }
+      },
+      {
+        "id": "duskfox",
+        "name": "Duskfox",
+        "description": "Alacritty: dark",
+        "css": "./themes/duskfox.css",
+        "codeTheme": {
+          "dark": "./themes/duskfox.code.json",
+          "light": "./themes/duskfox.code.json"
+        }
+      },
+      {
+        "id": "enfocado_dark",
+        "name": "Enfocado Dark",
+        "description": "Alacritty: dark",
+        "css": "./themes/enfocado_dark.css",
+        "codeTheme": {
+          "dark": "./themes/enfocado_dark.code.json",
+          "light": "./themes/enfocado_dark.code.json"
+        }
+      },
+      {
+        "id": "enfocado_light",
+        "name": "Enfocado Light",
+        "description": "Alacritty: light",
+        "css": "./themes/enfocado_light.css",
+        "codeTheme": {
+          "dark": "./themes/enfocado_light.code.json",
+          "light": "./themes/enfocado_light.code.json"
+        }
+      },
+      {
+        "id": "everforest_dark",
+        "name": "Everforest Dark",
+        "description": "Alacritty: dark",
+        "css": "./themes/everforest_dark.css",
+        "codeTheme": {
+          "dark": "./themes/everforest_dark.code.json",
+          "light": "./themes/everforest_dark.code.json"
+        }
+      },
+      {
+        "id": "everforest_dark_hard",
+        "name": "Everforest Dark Hard",
+        "description": "Alacritty: dark",
+        "css": "./themes/everforest_dark_hard.css",
+        "codeTheme": {
+          "dark": "./themes/everforest_dark_hard.code.json",
+          "light": "./themes/everforest_dark_hard.code.json"
+        }
+      },
+      {
+        "id": "everforest_dark_medium",
+        "name": "Everforest Dark Medium",
+        "description": "Alacritty: dark",
+        "css": "./themes/everforest_dark_medium.css",
+        "codeTheme": {
+          "dark": "./themes/everforest_dark_medium.code.json",
+          "light": "./themes/everforest_dark_medium.code.json"
+        }
+      },
+      {
+        "id": "everforest_dark_soft",
+        "name": "Everforest Dark Soft",
+        "description": "Alacritty: dark",
+        "css": "./themes/everforest_dark_soft.css",
+        "codeTheme": {
+          "dark": "./themes/everforest_dark_soft.code.json",
+          "light": "./themes/everforest_dark_soft.code.json"
+        }
+      },
+      {
+        "id": "everforest_light",
+        "name": "Everforest Light",
+        "description": "Alacritty: light",
+        "css": "./themes/everforest_light.css",
+        "codeTheme": {
+          "dark": "./themes/everforest_light.code.json",
+          "light": "./themes/everforest_light.code.json"
+        }
+      },
+      {
+        "id": "everforest_light_hard",
+        "name": "Everforest Light Hard",
+        "description": "Alacritty: light",
+        "css": "./themes/everforest_light_hard.css",
+        "codeTheme": {
+          "dark": "./themes/everforest_light_hard.code.json",
+          "light": "./themes/everforest_light_hard.code.json"
+        }
+      },
+      {
+        "id": "everforest_light_medium",
+        "name": "Everforest Light Medium",
+        "description": "Alacritty: light",
+        "css": "./themes/everforest_light_medium.css",
+        "codeTheme": {
+          "dark": "./themes/everforest_light_medium.code.json",
+          "light": "./themes/everforest_light_medium.code.json"
+        }
+      },
+      {
+        "id": "everforest_light_soft",
+        "name": "Everforest Light Soft",
+        "description": "Alacritty: light",
+        "css": "./themes/everforest_light_soft.css",
+        "codeTheme": {
+          "dark": "./themes/everforest_light_soft.code.json",
+          "light": "./themes/everforest_light_soft.code.json"
+        }
+      },
+      {
+        "id": "falcon",
+        "name": "Falcon",
+        "description": "Alacritty: dark",
+        "css": "./themes/falcon.css",
+        "codeTheme": {
+          "dark": "./themes/falcon.code.json",
+          "light": "./themes/falcon.code.json"
+        }
+      },
+      {
+        "id": "flat_remix",
+        "name": "Flat Remix",
+        "description": "Alacritty: dark",
+        "css": "./themes/flat_remix.css",
+        "codeTheme": {
+          "dark": "./themes/flat_remix.code.json",
+          "light": "./themes/flat_remix.code.json"
+        }
+      },
+      {
+        "id": "flexoki",
+        "name": "Flexoki",
+        "description": "Alacritty: dark",
+        "css": "./themes/flexoki.css",
+        "codeTheme": {
+          "dark": "./themes/flexoki.code.json",
+          "light": "./themes/flexoki.code.json"
+        }
+      },
+      {
+        "id": "flexoki-light",
+        "name": "Flexoki Light",
+        "description": "Alacritty: light",
+        "css": "./themes/flexoki-light.css",
+        "codeTheme": {
+          "dark": "./themes/flexoki-light.code.json",
+          "light": "./themes/flexoki-light.code.json"
+        }
+      },
+      {
+        "id": "ganbaru",
+        "name": "Ganbaru",
+        "description": "Alacritty: dark",
+        "css": "./themes/ganbaru.css",
+        "codeTheme": {
+          "dark": "./themes/ganbaru.code.json",
+          "light": "./themes/ganbaru.code.json"
+        }
+      },
+      {
+        "id": "ganbaru_matcha",
+        "name": "Ganbaru Matcha",
+        "description": "Alacritty: dark",
+        "css": "./themes/ganbaru_matcha.css",
+        "codeTheme": {
+          "dark": "./themes/ganbaru_matcha.code.json",
+          "light": "./themes/ganbaru_matcha.code.json"
+        }
+      },
+      {
+        "id": "github_dark",
+        "name": "GitHub Dark",
+        "description": "Alacritty: dark",
+        "css": "./themes/github_dark.css",
+        "codeTheme": {
+          "dark": "./themes/github_dark.code.json",
+          "light": "./themes/github_dark.code.json"
+        }
+      },
+      {
+        "id": "github_dark_colorblind",
+        "name": "GitHub Dark Colorblind",
+        "description": "Alacritty: dark",
+        "css": "./themes/github_dark_colorblind.css",
+        "codeTheme": {
+          "dark": "./themes/github_dark_colorblind.code.json",
+          "light": "./themes/github_dark_colorblind.code.json"
+        }
+      },
+      {
+        "id": "github_dark_default",
+        "name": "GitHub Dark Default",
+        "description": "Alacritty: dark",
+        "css": "./themes/github_dark_default.css",
+        "codeTheme": {
+          "dark": "./themes/github_dark_default.code.json",
+          "light": "./themes/github_dark_default.code.json"
+        }
+      },
+      {
+        "id": "github_dark_dimmed",
+        "name": "GitHub Dark Dimmed",
+        "description": "Alacritty: dark",
+        "css": "./themes/github_dark_dimmed.css",
+        "codeTheme": {
+          "dark": "./themes/github_dark_dimmed.code.json",
+          "light": "./themes/github_dark_dimmed.code.json"
+        }
+      },
+      {
+        "id": "github_dark_high_contrast",
+        "name": "GitHub Dark High Contrast",
+        "description": "Alacritty: dark",
+        "css": "./themes/github_dark_high_contrast.css",
+        "codeTheme": {
+          "dark": "./themes/github_dark_high_contrast.code.json",
+          "light": "./themes/github_dark_high_contrast.code.json"
+        }
+      },
+      {
+        "id": "github_dark_tritanopia",
+        "name": "GitHub Dark Tritanopia",
+        "description": "Alacritty: dark",
+        "css": "./themes/github_dark_tritanopia.css",
+        "codeTheme": {
+          "dark": "./themes/github_dark_tritanopia.code.json",
+          "light": "./themes/github_dark_tritanopia.code.json"
+        }
+      },
+      {
+        "id": "github_light",
+        "name": "GitHub Light",
+        "description": "Alacritty: light",
+        "css": "./themes/github_light.css",
+        "codeTheme": {
+          "dark": "./themes/github_light.code.json",
+          "light": "./themes/github_light.code.json"
+        }
+      },
+      {
+        "id": "github_light_colorblind",
+        "name": "GitHub Light Colorblind",
+        "description": "Alacritty: light",
+        "css": "./themes/github_light_colorblind.css",
+        "codeTheme": {
+          "dark": "./themes/github_light_colorblind.code.json",
+          "light": "./themes/github_light_colorblind.code.json"
+        }
+      },
+      {
+        "id": "github_light_default",
+        "name": "GitHub Light Default",
+        "description": "Alacritty: light",
+        "css": "./themes/github_light_default.css",
+        "codeTheme": {
+          "dark": "./themes/github_light_default.code.json",
+          "light": "./themes/github_light_default.code.json"
+        }
+      },
+      {
+        "id": "github_light_high_contrast",
+        "name": "GitHub Light High Contrast",
+        "description": "Alacritty: light",
+        "css": "./themes/github_light_high_contrast.css",
+        "codeTheme": {
+          "dark": "./themes/github_light_high_contrast.code.json",
+          "light": "./themes/github_light_high_contrast.code.json"
+        }
+      },
+      {
+        "id": "github_light_tritanopia",
+        "name": "GitHub Light Tritanopia",
+        "description": "Alacritty: light",
+        "css": "./themes/github_light_tritanopia.css",
+        "codeTheme": {
+          "dark": "./themes/github_light_tritanopia.code.json",
+          "light": "./themes/github_light_tritanopia.code.json"
+        }
+      },
+      {
+        "id": "gnome_terminal",
+        "name": "Gnome Terminal",
+        "description": "Alacritty: dark",
+        "css": "./themes/gnome_terminal.css",
+        "codeTheme": {
+          "dark": "./themes/gnome_terminal.code.json",
+          "light": "./themes/gnome_terminal.code.json"
+        }
+      },
+      {
+        "id": "google",
+        "name": "Google",
+        "description": "Alacritty: dark",
+        "css": "./themes/google.css",
+        "codeTheme": {
+          "dark": "./themes/google.code.json",
+          "light": "./themes/google.code.json"
+        }
+      },
+      {
+        "id": "gotham",
+        "name": "Gotham",
+        "description": "Alacritty: dark",
+        "css": "./themes/gotham.css",
+        "codeTheme": {
+          "dark": "./themes/gotham.code.json",
+          "light": "./themes/gotham.code.json"
+        }
+      },
+      {
+        "id": "gruber_darker",
+        "name": "Gruber Darker",
+        "description": "Alacritty: dark",
+        "css": "./themes/gruber_darker.css",
+        "codeTheme": {
+          "dark": "./themes/gruber_darker.code.json",
+          "light": "./themes/gruber_darker.code.json"
+        }
+      },
+      {
+        "id": "gruvbox_dark",
+        "name": "Gruvbox Dark",
+        "description": "Alacritty: dark",
+        "css": "./themes/gruvbox_dark.css",
+        "codeTheme": {
+          "dark": "./themes/gruvbox_dark.code.json",
+          "light": "./themes/gruvbox_dark.code.json"
+        }
+      },
+      {
+        "id": "gruvbox_light",
+        "name": "Gruvbox Light",
+        "description": "Alacritty: light",
+        "css": "./themes/gruvbox_light.css",
+        "codeTheme": {
+          "dark": "./themes/gruvbox_light.code.json",
+          "light": "./themes/gruvbox_light.code.json"
+        }
+      },
+      {
+        "id": "gruvbox_material",
+        "name": "Gruvbox Material",
+        "description": "Alacritty: dark",
+        "css": "./themes/gruvbox_material.css",
+        "codeTheme": {
+          "dark": "./themes/gruvbox_material.code.json",
+          "light": "./themes/gruvbox_material.code.json"
+        }
+      },
+      {
+        "id": "gruvbox_material_hard_dark",
+        "name": "Gruvbox Material Hard Dark",
+        "description": "Alacritty: dark",
+        "css": "./themes/gruvbox_material_hard_dark.css",
+        "codeTheme": {
+          "dark": "./themes/gruvbox_material_hard_dark.code.json",
+          "light": "./themes/gruvbox_material_hard_dark.code.json"
+        }
+      },
+      {
+        "id": "gruvbox_material_hard_light",
+        "name": "Gruvbox Material Hard Light",
+        "description": "Alacritty: light",
+        "css": "./themes/gruvbox_material_hard_light.css",
+        "codeTheme": {
+          "dark": "./themes/gruvbox_material_hard_light.code.json",
+          "light": "./themes/gruvbox_material_hard_light.code.json"
+        }
+      },
+      {
+        "id": "gruvbox_material_medium_dark",
+        "name": "Gruvbox Material Medium Dark",
+        "description": "Alacritty: dark",
+        "css": "./themes/gruvbox_material_medium_dark.css",
+        "codeTheme": {
+          "dark": "./themes/gruvbox_material_medium_dark.code.json",
+          "light": "./themes/gruvbox_material_medium_dark.code.json"
+        }
+      },
+      {
+        "id": "gruvbox_material_medium_light",
+        "name": "Gruvbox Material Medium Light",
+        "description": "Alacritty: light",
+        "css": "./themes/gruvbox_material_medium_light.css",
+        "codeTheme": {
+          "dark": "./themes/gruvbox_material_medium_light.code.json",
+          "light": "./themes/gruvbox_material_medium_light.code.json"
+        }
+      },
+      {
+        "id": "gruvbox_material_soft_dark",
+        "name": "Gruvbox Material Soft Dark",
+        "description": "Alacritty: dark",
+        "css": "./themes/gruvbox_material_soft_dark.css",
+        "codeTheme": {
+          "dark": "./themes/gruvbox_material_soft_dark.code.json",
+          "light": "./themes/gruvbox_material_soft_dark.code.json"
+        }
+      },
+      {
+        "id": "hardhacker",
+        "name": "Hardhacker",
+        "description": "Alacritty: dark",
+        "css": "./themes/hardhacker.css",
+        "codeTheme": {
+          "dark": "./themes/hardhacker.code.json",
+          "light": "./themes/hardhacker.code.json"
+        }
+      },
+      {
+        "id": "hatsunemiku",
+        "name": "Hatsunemiku",
+        "description": "Alacritty: dark",
+        "css": "./themes/hatsunemiku.css",
+        "codeTheme": {
+          "dark": "./themes/hatsunemiku.code.json",
+          "light": "./themes/hatsunemiku.code.json"
+        }
+      },
+      {
+        "id": "high_contrast",
+        "name": "High Contrast",
+        "description": "Alacritty: dark",
+        "css": "./themes/high_contrast.css",
+        "codeTheme": {
+          "dark": "./themes/high_contrast.code.json",
+          "light": "./themes/high_contrast.code.json"
+        }
+      },
+      {
+        "id": "horizon_dark",
+        "name": "Horizon Dark",
+        "description": "Alacritty: dark",
+        "css": "./themes/horizon_dark.css",
+        "codeTheme": {
+          "dark": "./themes/horizon_dark.code.json",
+          "light": "./themes/horizon_dark.code.json"
+        }
+      },
+      {
+        "id": "hyper",
+        "name": "Hyper",
+        "description": "Alacritty: dark",
+        "css": "./themes/hyper.css",
+        "codeTheme": {
+          "dark": "./themes/hyper.code.json",
+          "light": "./themes/hyper.code.json"
+        }
+      },
+      {
+        "id": "iceberg",
+        "name": "Iceberg",
+        "description": "Alacritty: dark",
+        "css": "./themes/iceberg.css",
+        "codeTheme": {
+          "dark": "./themes/iceberg.code.json",
+          "light": "./themes/iceberg.code.json"
+        }
+      },
+      {
+        "id": "inferno",
+        "name": "Inferno",
+        "description": "Alacritty: dark",
+        "css": "./themes/inferno.css",
+        "codeTheme": {
+          "dark": "./themes/inferno.code.json",
+          "light": "./themes/inferno.code.json"
+        }
+      },
+      {
+        "id": "iris",
+        "name": "Iris",
+        "description": "Alacritty: dark",
+        "css": "./themes/iris.css",
+        "codeTheme": {
+          "dark": "./themes/iris.code.json",
+          "light": "./themes/iris.code.json"
+        }
+      },
+      {
+        "id": "iterm",
+        "name": "Iterm",
+        "description": "Alacritty: dark",
+        "css": "./themes/iterm.css",
+        "codeTheme": {
+          "dark": "./themes/iterm.code.json",
+          "light": "./themes/iterm.code.json"
+        }
+      },
+      {
+        "id": "iterm_solardark",
+        "name": "Iterm Solardark",
+        "description": "Alacritty: dark",
+        "css": "./themes/iterm_solardark.css",
+        "codeTheme": {
+          "dark": "./themes/iterm_solardark.code.json",
+          "light": "./themes/iterm_solardark.code.json"
+        }
+      },
+      {
+        "id": "kanagawa_dragon",
+        "name": "Kanagawa Dragon",
+        "description": "Alacritty: dark",
+        "css": "./themes/kanagawa_dragon.css",
+        "codeTheme": {
+          "dark": "./themes/kanagawa_dragon.code.json",
+          "light": "./themes/kanagawa_dragon.code.json"
+        }
+      },
+      {
+        "id": "kanagawa_wave",
+        "name": "Kanagawa Wave",
+        "description": "Alacritty: dark",
+        "css": "./themes/kanagawa_wave.css",
+        "codeTheme": {
+          "dark": "./themes/kanagawa_wave.code.json",
+          "light": "./themes/kanagawa_wave.code.json"
+        }
+      },
+      {
+        "id": "kimbie_dark",
+        "name": "Kimbie Dark",
+        "description": "Alacritty: dark",
+        "css": "./themes/kimbie_dark.css",
+        "codeTheme": {
+          "dark": "./themes/kimbie_dark.code.json",
+          "light": "./themes/kimbie_dark.code.json"
+        }
+      },
+      {
+        "id": "kimbie_light",
+        "name": "Kimbie Light",
+        "description": "Alacritty: light",
+        "css": "./themes/kimbie_light.css",
+        "codeTheme": {
+          "dark": "./themes/kimbie_light.code.json",
+          "light": "./themes/kimbie_light.code.json"
+        }
+      },
+      {
+        "id": "kitty",
+        "name": "Kitty",
+        "description": "Alacritty: dark",
+        "css": "./themes/kitty.css",
+        "codeTheme": {
+          "dark": "./themes/kitty.code.json",
+          "light": "./themes/kitty.code.json"
+        }
+      },
+      {
+        "id": "konsole_linux",
+        "name": "Konsole Linux",
+        "description": "Alacritty: dark",
+        "css": "./themes/konsole_linux.css",
+        "codeTheme": {
+          "dark": "./themes/konsole_linux.code.json",
+          "light": "./themes/konsole_linux.code.json"
+        }
+      },
+      {
+        "id": "linux",
+        "name": "Linux",
+        "description": "Alacritty: dark",
+        "css": "./themes/linux.css",
+        "codeTheme": {
+          "dark": "./themes/linux.code.json",
+          "light": "./themes/linux.code.json"
+        }
+      },
+      {
+        "id": "low_contrast",
+        "name": "Low Contrast",
+        "description": "Alacritty: dark",
+        "css": "./themes/low_contrast.css",
+        "codeTheme": {
+          "dark": "./themes/low_contrast.code.json",
+          "light": "./themes/low_contrast.code.json"
+        }
+      },
+      {
+        "id": "mariana",
+        "name": "Mariana",
+        "description": "Alacritty: dark",
+        "css": "./themes/mariana.css",
+        "codeTheme": {
+          "dark": "./themes/mariana.code.json",
+          "light": "./themes/mariana.code.json"
+        }
+      },
+      {
+        "id": "marine_dark",
+        "name": "Marine Dark",
+        "description": "Alacritty: dark",
+        "css": "./themes/marine_dark.css",
+        "codeTheme": {
+          "dark": "./themes/marine_dark.code.json",
+          "light": "./themes/marine_dark.code.json"
+        }
+      },
+      {
+        "id": "material_theme",
+        "name": "Material Theme",
+        "description": "Alacritty: dark",
+        "css": "./themes/material_theme.css",
+        "codeTheme": {
+          "dark": "./themes/material_theme.code.json",
+          "light": "./themes/material_theme.code.json"
+        }
+      },
+      {
+        "id": "material_theme_mod",
+        "name": "Material Theme Mod",
+        "description": "Alacritty: dark",
+        "css": "./themes/material_theme_mod.css",
+        "codeTheme": {
+          "dark": "./themes/material_theme_mod.code.json",
+          "light": "./themes/material_theme_mod.code.json"
+        }
+      },
+      {
+        "id": "meliora",
+        "name": "Meliora",
+        "description": "Alacritty: dark",
+        "css": "./themes/meliora.css",
+        "codeTheme": {
+          "dark": "./themes/meliora.code.json",
+          "light": "./themes/meliora.code.json"
+        }
+      },
+      {
+        "id": "miasma",
+        "name": "Miasma",
+        "description": "Alacritty: dark",
+        "css": "./themes/miasma.css",
+        "codeTheme": {
+          "dark": "./themes/miasma.code.json",
+          "light": "./themes/miasma.code.json"
+        }
+      },
+      {
+        "id": "midnight_haze",
+        "name": "Midnight Haze",
+        "description": "Alacritty: dark",
+        "css": "./themes/midnight_haze.css",
+        "codeTheme": {
+          "dark": "./themes/midnight_haze.code.json",
+          "light": "./themes/midnight_haze.code.json"
+        }
+      },
+      {
+        "id": "modus_operandi",
+        "name": "Modus Operandi",
+        "description": "Alacritty: light",
+        "css": "./themes/modus_operandi.css",
+        "codeTheme": {
+          "dark": "./themes/modus_operandi.code.json",
+          "light": "./themes/modus_operandi.code.json"
+        }
+      },
+      {
+        "id": "modus_vivendi",
+        "name": "Modus Vivendi",
+        "description": "Alacritty: dark",
+        "css": "./themes/modus_vivendi.css",
+        "codeTheme": {
+          "dark": "./themes/modus_vivendi.code.json",
+          "light": "./themes/modus_vivendi.code.json"
+        }
+      },
+      {
+        "id": "monokai",
+        "name": "Monokai",
+        "description": "Alacritty: dark",
+        "css": "./themes/monokai.css",
+        "codeTheme": {
+          "dark": "./themes/monokai.code.json",
+          "light": "./themes/monokai.code.json"
+        }
+      },
+      {
+        "id": "monokai_charcoal",
+        "name": "Monokai Charcoal",
+        "description": "Alacritty: dark",
+        "css": "./themes/monokai_charcoal.css",
+        "codeTheme": {
+          "dark": "./themes/monokai_charcoal.code.json",
+          "light": "./themes/monokai_charcoal.code.json"
+        }
+      },
+      {
+        "id": "monokai_pro",
+        "name": "Monokai Pro",
+        "description": "Alacritty: dark",
+        "css": "./themes/monokai_pro.css",
+        "codeTheme": {
+          "dark": "./themes/monokai_pro.code.json",
+          "light": "./themes/monokai_pro.code.json"
+        }
+      },
+      {
+        "id": "moonfly",
+        "name": "Moonfly",
+        "description": "Alacritty: dark",
+        "css": "./themes/moonfly.css",
+        "codeTheme": {
+          "dark": "./themes/moonfly.code.json",
+          "light": "./themes/moonfly.code.json"
+        }
+      },
+      {
+        "id": "moonlight_ii_vscode",
+        "name": "Moonlight II VS Code",
+        "description": "Alacritty: dark",
+        "css": "./themes/moonlight_ii_vscode.css",
+        "codeTheme": {
+          "dark": "./themes/moonlight_ii_vscode.code.json",
+          "light": "./themes/moonlight_ii_vscode.code.json"
+        }
+      },
+      {
+        "id": "msx",
+        "name": "MSX",
+        "description": "Alacritty: dark",
+        "css": "./themes/msx.css",
+        "codeTheme": {
+          "dark": "./themes/msx.code.json",
+          "light": "./themes/msx.code.json"
+        }
+      },
+      {
+        "id": "night_owl",
+        "name": "Night Owl",
+        "description": "Alacritty: dark",
+        "css": "./themes/night_owl.css",
+        "codeTheme": {
+          "dark": "./themes/night_owl.code.json",
+          "light": "./themes/night_owl.code.json"
+        }
+      },
+      {
+        "id": "night_owlish_light",
+        "name": "Night Owlish Light",
+        "description": "Alacritty: light",
+        "css": "./themes/night_owlish_light.css",
+        "codeTheme": {
+          "dark": "./themes/night_owlish_light.code.json",
+          "light": "./themes/night_owlish_light.code.json"
+        }
+      },
+      {
+        "id": "nightfly",
+        "name": "Nightfly",
+        "description": "Alacritty: dark",
+        "css": "./themes/nightfly.css",
+        "codeTheme": {
+          "dark": "./themes/nightfly.code.json",
+          "light": "./themes/nightfly.code.json"
+        }
+      },
+      {
+        "id": "nightfox",
+        "name": "Nightfox",
+        "description": "Alacritty: dark",
+        "css": "./themes/nightfox.css",
+        "codeTheme": {
+          "dark": "./themes/nightfox.code.json",
+          "light": "./themes/nightfox.code.json"
+        }
+      },
+      {
+        "id": "noctis_lux",
+        "name": "Noctis Lux",
+        "description": "Alacritty: light",
+        "css": "./themes/noctis_lux.css",
+        "codeTheme": {
+          "dark": "./themes/noctis_lux.code.json",
+          "light": "./themes/noctis_lux.code.json"
+        }
+      },
+      {
+        "id": "nord-alacritty",
+        "name": "Nord",
+        "description": "Alacritty: dark",
+        "css": "./themes/nord-alacritty.css",
+        "codeTheme": {
+          "dark": "./themes/nord-alacritty.code.json",
+          "light": "./themes/nord-alacritty.code.json"
+        }
+      },
+      {
+        "id": "nord_light",
+        "name": "Nord Light",
+        "description": "Alacritty: light",
+        "css": "./themes/nord_light.css",
+        "codeTheme": {
+          "dark": "./themes/nord_light.code.json",
+          "light": "./themes/nord_light.code.json"
+        }
+      },
+      {
+        "id": "nordfox",
+        "name": "Nordfox",
+        "description": "Alacritty: dark",
+        "css": "./themes/nordfox.css",
+        "codeTheme": {
+          "dark": "./themes/nordfox.code.json",
+          "light": "./themes/nordfox.code.json"
+        }
+      },
+      {
+        "id": "nordic",
+        "name": "Nordic",
+        "description": "Alacritty: dark",
+        "css": "./themes/nordic.css",
+        "codeTheme": {
+          "dark": "./themes/nordic.code.json",
+          "light": "./themes/nordic.code.json"
+        }
+      },
+      {
+        "id": "nvim_dark",
+        "name": "Nvim Dark",
+        "description": "Alacritty: dark",
+        "css": "./themes/nvim_dark.css",
+        "codeTheme": {
+          "dark": "./themes/nvim_dark.code.json",
+          "light": "./themes/nvim_dark.code.json"
+        }
+      },
+      {
+        "id": "oceanic_next",
+        "name": "Oceanic Next",
+        "description": "Alacritty: dark",
+        "css": "./themes/oceanic_next.css",
+        "codeTheme": {
+          "dark": "./themes/oceanic_next.code.json",
+          "light": "./themes/oceanic_next.code.json"
+        }
+      },
+      {
+        "id": "omni",
+        "name": "Omni",
+        "description": "Alacritty: dark",
+        "css": "./themes/omni.css",
+        "codeTheme": {
+          "dark": "./themes/omni.code.json",
+          "light": "./themes/omni.code.json"
+        }
+      },
+      {
+        "id": "one_dark",
+        "name": "One Dark",
+        "description": "Alacritty: dark",
+        "css": "./themes/one_dark.css",
+        "codeTheme": {
+          "dark": "./themes/one_dark.code.json",
+          "light": "./themes/one_dark.code.json"
+        }
+      },
+      {
+        "id": "one_light",
+        "name": "One Light",
+        "description": "Alacritty: light",
+        "css": "./themes/one_light.css",
+        "codeTheme": {
+          "dark": "./themes/one_light.code.json",
+          "light": "./themes/one_light.code.json"
+        }
+      },
+      {
+        "id": "oxocarbon",
+        "name": "Oxocarbon",
+        "description": "Alacritty: dark",
+        "css": "./themes/oxocarbon.css",
+        "codeTheme": {
+          "dark": "./themes/oxocarbon.code.json",
+          "light": "./themes/oxocarbon.code.json"
+        }
+      },
+      {
+        "id": "palenight",
+        "name": "Palenight",
+        "description": "Alacritty: dark",
+        "css": "./themes/palenight.css",
+        "codeTheme": {
+          "dark": "./themes/palenight.code.json",
+          "light": "./themes/palenight.code.json"
+        }
+      },
+      {
+        "id": "panda",
+        "name": "Panda",
+        "description": "Alacritty: dark",
+        "css": "./themes/panda.css",
+        "codeTheme": {
+          "dark": "./themes/panda.code.json",
+          "light": "./themes/panda.code.json"
+        }
+      },
+      {
+        "id": "papercolor_dark",
+        "name": "Papercolor Dark",
+        "description": "Alacritty: dark",
+        "css": "./themes/papercolor_dark.css",
+        "codeTheme": {
+          "dark": "./themes/papercolor_dark.code.json",
+          "light": "./themes/papercolor_dark.code.json"
+        }
+      },
+      {
+        "id": "papercolor_light",
+        "name": "Papercolor Light",
+        "description": "Alacritty: light",
+        "css": "./themes/papercolor_light.css",
+        "codeTheme": {
+          "dark": "./themes/papercolor_light.code.json",
+          "light": "./themes/papercolor_light.code.json"
+        }
+      },
+      {
+        "id": "papertheme",
+        "name": "Papertheme",
+        "description": "Alacritty: light",
+        "css": "./themes/papertheme.css",
+        "codeTheme": {
+          "dark": "./themes/papertheme.code.json",
+          "light": "./themes/papertheme.code.json"
+        }
+      },
+      {
+        "id": "pastel_dark",
+        "name": "Pastel Dark",
+        "description": "Alacritty: dark",
+        "css": "./themes/pastel_dark.css",
+        "codeTheme": {
+          "dark": "./themes/pastel_dark.code.json",
+          "light": "./themes/pastel_dark.code.json"
+        }
+      },
+      {
+        "id": "pencil_dark",
+        "name": "Pencil Dark",
+        "description": "Alacritty: dark",
+        "css": "./themes/pencil_dark.css",
+        "codeTheme": {
+          "dark": "./themes/pencil_dark.code.json",
+          "light": "./themes/pencil_dark.code.json"
+        }
+      },
+      {
+        "id": "pencil_light",
+        "name": "Pencil Light",
+        "description": "Alacritty: light",
+        "css": "./themes/pencil_light.css",
+        "codeTheme": {
+          "dark": "./themes/pencil_light.code.json",
+          "light": "./themes/pencil_light.code.json"
+        }
+      },
+      {
+        "id": "pink_cat_boo",
+        "name": "Pink Cat Boo",
+        "description": "Alacritty: dark",
+        "css": "./themes/pink_cat_boo.css",
+        "codeTheme": {
+          "dark": "./themes/pink_cat_boo.code.json",
+          "light": "./themes/pink_cat_boo.code.json"
+        }
+      },
+      {
+        "id": "rainbow",
+        "name": "Rainbow",
+        "description": "Alacritty: dark",
+        "css": "./themes/rainbow.css",
+        "codeTheme": {
+          "dark": "./themes/rainbow.code.json",
+          "light": "./themes/rainbow.code.json"
+        }
+      },
+      {
+        "id": "rasmus",
+        "name": "Rasmus",
+        "description": "Alacritty: dark",
+        "css": "./themes/rasmus.css",
+        "codeTheme": {
+          "dark": "./themes/rasmus.code.json",
+          "light": "./themes/rasmus.code.json"
+        }
+      },
+      {
+        "id": "remedy_dark",
+        "name": "Remedy Dark",
+        "description": "Alacritty: dark",
+        "css": "./themes/remedy_dark.css",
+        "codeTheme": {
+          "dark": "./themes/remedy_dark.code.json",
+          "light": "./themes/remedy_dark.code.json"
+        }
+      },
+      {
+        "id": "rigel",
+        "name": "Rigel",
+        "description": "Alacritty: dark",
+        "css": "./themes/rigel.css",
+        "codeTheme": {
+          "dark": "./themes/rigel.code.json",
+          "light": "./themes/rigel.code.json"
+        }
+      },
+      {
+        "id": "rose_pine",
+        "name": "Rose Pine",
+        "description": "Alacritty: dark",
+        "css": "./themes/rose_pine.css",
+        "codeTheme": {
+          "dark": "./themes/rose_pine.code.json",
+          "light": "./themes/rose_pine.code.json"
+        }
+      },
+      {
+        "id": "rose_pine_dawn",
+        "name": "Rose Pine Dawn",
+        "description": "Alacritty: light",
+        "css": "./themes/rose_pine_dawn.css",
+        "codeTheme": {
+          "dark": "./themes/rose_pine_dawn.code.json",
+          "light": "./themes/rose_pine_dawn.code.json"
+        }
+      },
+      {
+        "id": "rose_pine_moon",
+        "name": "Rose Pine Moon",
+        "description": "Alacritty: dark",
+        "css": "./themes/rose_pine_moon.css",
+        "codeTheme": {
+          "dark": "./themes/rose_pine_moon.code.json",
+          "light": "./themes/rose_pine_moon.code.json"
+        }
+      },
+      {
+        "id": "seashells",
+        "name": "Seashells",
+        "description": "Alacritty: dark",
+        "css": "./themes/seashells.css",
+        "codeTheme": {
+          "dark": "./themes/seashells.code.json",
+          "light": "./themes/seashells.code.json"
+        }
+      },
+      {
+        "id": "selenized_dark",
+        "name": "Selenized Dark",
+        "description": "Alacritty: dark",
+        "css": "./themes/selenized_dark.css",
+        "codeTheme": {
+          "dark": "./themes/selenized_dark.code.json",
+          "light": "./themes/selenized_dark.code.json"
+        }
+      },
+      {
+        "id": "selenized_light",
+        "name": "Selenized Light",
+        "description": "Alacritty: light",
+        "css": "./themes/selenized_light.css",
+        "codeTheme": {
+          "dark": "./themes/selenized_light.code.json",
+          "light": "./themes/selenized_light.code.json"
+        }
+      },
+      {
+        "id": "seoul256-light",
+        "name": "Seoul256 Light",
+        "description": "Alacritty: light",
+        "css": "./themes/seoul256-light.css",
+        "codeTheme": {
+          "dark": "./themes/seoul256-light.code.json",
+          "light": "./themes/seoul256-light.code.json"
+        }
+      },
+      {
+        "id": "smoooooth",
+        "name": "Smoooooth",
+        "description": "Alacritty: dark",
+        "css": "./themes/smoooooth.css",
+        "codeTheme": {
+          "dark": "./themes/smoooooth.code.json",
+          "light": "./themes/smoooooth.code.json"
+        }
+      },
+      {
+        "id": "snazzy",
+        "name": "Snazzy",
+        "description": "Alacritty: dark",
+        "css": "./themes/snazzy.css",
+        "codeTheme": {
+          "dark": "./themes/snazzy.code.json",
+          "light": "./themes/snazzy.code.json"
+        }
+      },
+      {
+        "id": "solarized_dark",
+        "name": "Solarized Dark",
+        "description": "Alacritty: dark",
+        "css": "./themes/solarized_dark.css",
+        "codeTheme": {
+          "dark": "./themes/solarized_dark.code.json",
+          "light": "./themes/solarized_dark.code.json"
+        }
+      },
+      {
+        "id": "solarized_light",
+        "name": "Solarized Light",
+        "description": "Alacritty: light",
+        "css": "./themes/solarized_light.css",
+        "codeTheme": {
+          "dark": "./themes/solarized_light.code.json",
+          "light": "./themes/solarized_light.code.json"
+        }
+      },
+      {
+        "id": "solarized_osaka",
+        "name": "Solarized Osaka",
+        "description": "Alacritty: dark",
+        "css": "./themes/solarized_osaka.css",
+        "codeTheme": {
+          "dark": "./themes/solarized_osaka.code.json",
+          "light": "./themes/solarized_osaka.code.json"
+        }
+      },
+      {
+        "id": "solarized_osaka_day",
+        "name": "Solarized Osaka Day",
+        "description": "Alacritty: light",
+        "css": "./themes/solarized_osaka_day.css",
+        "codeTheme": {
+          "dark": "./themes/solarized_osaka_day.code.json",
+          "light": "./themes/solarized_osaka_day.code.json"
+        }
+      },
+      {
+        "id": "sonokai",
+        "name": "Sonokai",
+        "description": "Alacritty: dark",
+        "css": "./themes/sonokai.css",
+        "codeTheme": {
+          "dark": "./themes/sonokai.code.json",
+          "light": "./themes/sonokai.code.json"
+        }
+      },
+      {
+        "id": "spacegray",
+        "name": "Spacegray",
+        "description": "Alacritty: dark",
+        "css": "./themes/spacegray.css",
+        "codeTheme": {
+          "dark": "./themes/spacegray.code.json",
+          "light": "./themes/spacegray.code.json"
+        }
+      },
+      {
+        "id": "synthwave_84",
+        "name": "Synthwave 84",
+        "description": "Alacritty: dark",
+        "css": "./themes/synthwave_84.css",
+        "codeTheme": {
+          "dark": "./themes/synthwave_84.code.json",
+          "light": "./themes/synthwave_84.code.json"
+        }
+      },
+      {
+        "id": "taerminal",
+        "name": "Taerminal",
+        "description": "Alacritty: dark",
+        "css": "./themes/taerminal.css",
+        "codeTheme": {
+          "dark": "./themes/taerminal.code.json",
+          "light": "./themes/taerminal.code.json"
+        }
+      },
+      {
+        "id": "tango_dark",
+        "name": "Tango Dark",
+        "description": "Alacritty: dark",
+        "css": "./themes/tango_dark.css",
+        "codeTheme": {
+          "dark": "./themes/tango_dark.code.json",
+          "light": "./themes/tango_dark.code.json"
+        }
+      },
+      {
+        "id": "tender",
+        "name": "Tender",
+        "description": "Alacritty: dark",
+        "css": "./themes/tender.css",
+        "codeTheme": {
+          "dark": "./themes/tender.code.json",
+          "light": "./themes/tender.code.json"
+        }
+      },
+      {
+        "id": "terafox",
+        "name": "Terafox",
+        "description": "Alacritty: dark",
+        "css": "./themes/terafox.css",
+        "codeTheme": {
+          "dark": "./themes/terafox.code.json",
+          "light": "./themes/terafox.code.json"
+        }
+      },
+      {
+        "id": "terminal_app",
+        "name": "Terminal App",
+        "description": "Alacritty: dark",
+        "css": "./themes/terminal_app.css",
+        "codeTheme": {
+          "dark": "./themes/terminal_app.code.json",
+          "light": "./themes/terminal_app.code.json"
+        }
+      },
+      {
+        "id": "thelovelace",
+        "name": "Thelovelace",
+        "description": "Alacritty: dark",
+        "css": "./themes/thelovelace.css",
+        "codeTheme": {
+          "dark": "./themes/thelovelace.code.json",
+          "light": "./themes/thelovelace.code.json"
+        }
+      },
+      {
+        "id": "tokyo_night",
+        "name": "Tokyo Night",
+        "description": "Alacritty: dark",
+        "css": "./themes/tokyo_night.css",
+        "codeTheme": {
+          "dark": "./themes/tokyo_night.code.json",
+          "light": "./themes/tokyo_night.code.json"
+        }
+      },
+      {
+        "id": "tokyo_night_enhanced",
+        "name": "Tokyo Night Enhanced",
+        "description": "Alacritty: dark",
+        "css": "./themes/tokyo_night_enhanced.css",
+        "codeTheme": {
+          "dark": "./themes/tokyo_night_enhanced.code.json",
+          "light": "./themes/tokyo_night_enhanced.code.json"
+        }
+      },
+      {
+        "id": "tokyo_night_light",
+        "name": "Tokyo Night Light",
+        "description": "Alacritty: light",
+        "css": "./themes/tokyo_night_light.css",
+        "codeTheme": {
+          "dark": "./themes/tokyo_night_light.code.json",
+          "light": "./themes/tokyo_night_light.code.json"
+        }
+      },
+      {
+        "id": "tokyo_night_storm",
+        "name": "Tokyo Night Storm",
+        "description": "Alacritty: dark",
+        "css": "./themes/tokyo_night_storm.css",
+        "codeTheme": {
+          "dark": "./themes/tokyo_night_storm.code.json",
+          "light": "./themes/tokyo_night_storm.code.json"
+        }
+      },
+      {
+        "id": "tomorrow",
+        "name": "Tomorrow",
+        "description": "Alacritty: light",
+        "css": "./themes/tomorrow.css",
+        "codeTheme": {
+          "dark": "./themes/tomorrow.code.json",
+          "light": "./themes/tomorrow.code.json"
+        }
+      },
+      {
+        "id": "tomorrow_night",
+        "name": "Tomorrow Night",
+        "description": "Alacritty: dark",
+        "css": "./themes/tomorrow_night.css",
+        "codeTheme": {
+          "dark": "./themes/tomorrow_night.code.json",
+          "light": "./themes/tomorrow_night.code.json"
+        }
+      },
+      {
+        "id": "tomorrow_night_blue",
+        "name": "Tomorrow Night Blue",
+        "description": "Alacritty: dark",
+        "css": "./themes/tomorrow_night_blue.css",
+        "codeTheme": {
+          "dark": "./themes/tomorrow_night_blue.code.json",
+          "light": "./themes/tomorrow_night_blue.code.json"
+        }
+      },
+      {
+        "id": "tomorrow_night_bright",
+        "name": "Tomorrow Night Bright",
+        "description": "Alacritty: dark",
+        "css": "./themes/tomorrow_night_bright.css",
+        "codeTheme": {
+          "dark": "./themes/tomorrow_night_bright.code.json",
+          "light": "./themes/tomorrow_night_bright.code.json"
+        }
+      },
+      {
+        "id": "tomorrow_night_eighties",
+        "name": "Tomorrow Night Eighties",
+        "description": "Alacritty: dark",
+        "css": "./themes/tomorrow_night_eighties.css",
+        "codeTheme": {
+          "dark": "./themes/tomorrow_night_eighties.code.json",
+          "light": "./themes/tomorrow_night_eighties.code.json"
+        }
+      },
+      {
+        "id": "ubuntu",
+        "name": "Ubuntu",
+        "description": "Alacritty: dark",
+        "css": "./themes/ubuntu.css",
+        "codeTheme": {
+          "dark": "./themes/ubuntu.code.json",
+          "light": "./themes/ubuntu.code.json"
+        }
+      },
+      {
+        "id": "vesper",
+        "name": "Vesper",
+        "description": "Alacritty: dark",
+        "css": "./themes/vesper.css",
+        "codeTheme": {
+          "dark": "./themes/vesper.code.json",
+          "light": "./themes/vesper.code.json"
+        }
+      },
+      {
+        "id": "vscode",
+        "name": "VS Code",
+        "description": "Alacritty: dark",
+        "css": "./themes/vscode.css",
+        "codeTheme": {
+          "dark": "./themes/vscode.code.json",
+          "light": "./themes/vscode.code.json"
+        }
+      },
+      {
+        "id": "wombat",
+        "name": "Wombat",
+        "description": "Alacritty: dark",
+        "css": "./themes/wombat.css",
+        "codeTheme": {
+          "dark": "./themes/wombat.code.json",
+          "light": "./themes/wombat.code.json"
+        }
+      },
+      {
+        "id": "xterm",
+        "name": "Xterm",
+        "description": "Alacritty: dark",
+        "css": "./themes/xterm.css",
+        "codeTheme": {
+          "dark": "./themes/xterm.code.json",
+          "light": "./themes/xterm.code.json"
+        }
+      },
+      {
+        "id": "zenburn",
+        "name": "Zenburn",
+        "description": "Alacritty: dark",
+        "css": "./themes/zenburn.css",
+        "codeTheme": {
+          "dark": "./themes/zenburn.code.json",
+          "light": "./themes/zenburn.code.json"
+        }
+      }
+    ]
+  },
+  "bbMarketplace": {},
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.216",
+    "@types/node": "^22.0.0",
+    "smol-toml": "^1.9.1",
+    "typescript": "^5.7.0"
+  },
+  "description": "Every alacritty-theme palette as a bb theme.",
+  "license": "MIT",
+  "scripts": {
+    "generate": "node generator/generate.mjs",
+    "test": "node --test --test-concurrency=4 generator/",
+    "typecheck": "tsc"
+  }
+}

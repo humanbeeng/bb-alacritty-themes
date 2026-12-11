@@ -1,0 +1,144 @@
+{
+  "name": "Alacritty Tomorrow Night Eighties",
+  "type": "dark",
+  "colors": {
+    "editor.background": "#2d2d2d",
+    "editor.foreground": "#cccccc",
+    "editorLineNumber.foreground": "#cccccc",
+    "gitDecoration.addedResourceForeground": "#99cc99",
+    "gitDecoration.deletedResourceForeground": "#f2777a",
+    "gitDecoration.modifiedResourceForeground": "#6699cc",
+    "terminal.ansiBlack": "#2d2d2d",
+    "terminal.ansiBrightBlack": "#666666",
+    "terminal.ansiRed": "#f2777a",
+    "terminal.ansiBrightRed": "#ff3334",
+    "terminal.ansiGreen": "#99cc99",
+    "terminal.ansiBrightGreen": "#9ec400",
+    "terminal.ansiYellow": "#f99157",
+    "terminal.ansiBrightYellow": "#ffcc66",
+    "terminal.ansiBlue": "#6699cc",
+    "terminal.ansiBrightBlue": "#6699cc",
+    "terminal.ansiMagenta": "#cc99cc",
+    "terminal.ansiBrightMagenta": "#b77ee0",
+    "terminal.ansiCyan": "#66cccc",
+    "terminal.ansiBrightCyan": "#54ced6",
+    "terminal.ansiWhite": "#515151",
+    "terminal.ansiBrightWhite": "#393939",
+    "editorCursor.foreground": "#cccccc"
+  },
+  "tokenColors": [
+    {
+      "settings": {
+        "foreground": "#cccccc",
+        "background": "#2d2d2d"
+      }
+    },
+    {
+      "scope": [
+        "comment",
+        "punctuation.definition.comment"
+      ],
+      "settings": {
+        "foreground": "#cccccc",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "string",
+        "string.quoted",
+        "string.template",
+        "markup.inserted"
+      ],
+      "settings": {
+        "foreground": "#99cc99"
+      }
+    },
+    {
+      "scope": [
+        "constant.numeric",
+        "constant.language",
+        "constant.character",
+        "constant.other",
+        "entity.other.attribute-name"
+      ],
+      "settings": {
+        "foreground": "#f99157"
+      }
+    },
+    {
+      "scope": [
+        "keyword",
+        "keyword.control",
+        "storage",
+        "storage.type",
+        "storage.modifier"
+      ],
+      "settings": {
+        "foreground": "#cc99cc"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function",
+        "support.function",
+        "meta.function-call",
+        "markup.changed"
+      ],
+      "settings": {
+        "foreground": "#6699cc"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type",
+        "entity.name.class",
+        "support.type",
+        "support.class",
+        "entity.other.inherited-class",
+        "markup.underline.link"
+      ],
+      "settings": {
+        "foreground": "#66cccc"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.tag",
+        "variable.language",
+        "markup.deleted",
+        "invalid"
+      ],
+      "settings": {
+        "foreground": "#f2777a"
+      }
+    },
+    {
+      "scope": [
+        "markup.heading"
+      ],
+      "settings": {
+        "foreground": "#6699cc",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "scope": [
+        "markup.bold"
+      ],
+      "settings": {
+        "foreground": "#cccccc",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "scope": [
+        "markup.italic"
+      ],
+      "settings": {
+        "foreground": "#cccccc",
+        "fontStyle": "italic"
+      }
+    }
+  ]
+}

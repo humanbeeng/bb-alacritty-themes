@@ -1,0 +1,5 @@
+The colours in this directory come from alacritty-theme (https://github.com/alacritty/alacritty-theme),
+commit 52d05307d64d988e16678f98f876b54592c2777f, licensed under the Apache License 2.0 (see LICENSE here).
+Each theme's original authors are credited in its source TOML file.
+Changes: each TOML theme was converted to a bb theme stylesheet (*.css) and a
+VS Code colour theme (*.code.json) by generator/generate.mjs.
