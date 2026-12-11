@@ -1,0 +1,18 @@
+/*
+ * TEMPORARY, remove once bb bounds the Palette menu itself.
+ * bb 0.51's dropdown menus are overflow: hidden with no max-height, so the
+ * Palette list (180+ themes with this plugin) runs off the window and can't
+ * be scrolled. This bounds it to the space bb's menu positioning reports,
+ * the same way bb's own picker menus do. It matches only while the Palette
+ * button is open, plus any menu fading out while that button is on screen:
+ * the button reports closed before the fade ends, and without the second
+ * selector the full list would flash. A short menu is unchanged by the cap.
+ * If bb renames the button's aria-label, the rule stops matching and the
+ * list is as before.
+ */
+:root:has(button[aria-label="Palette"][aria-expanded="true"]) [data-radix-menu-content],
+:root:has(button[aria-label="Palette"]) [data-radix-menu-content][data-state="closed"] {
+  max-height: min(var(--radix-dropdown-menu-content-available-height), calc(100dvh - 0.5rem));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}

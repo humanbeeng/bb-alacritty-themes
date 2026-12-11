@@ -16,6 +16,7 @@
       "icon": "Palette"
     },
     "server": "./server.ts",
+    "app": "./app.ts",
     "skills": [],
     "themes": [
       {

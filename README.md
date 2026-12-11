@@ -51,6 +51,13 @@ change `generator/map.mjs`, not the output.
 Only `#rgb`, `#rrggbb` and `0xrrggbb` values are read; anything else in a
 theme file is ignored, so a theme cannot inject CSS.
 
+## Palette list scrolling (temporary)
+
+bb 0.51 doesn't limit the height of the Palette menu, so with 180+ themes the
+list runs off the window and can't be scrolled. `app.css` limits that one
+menu to the window while it is open, and `app.ts` only exists to keep that
+stylesheet loaded. Delete both, and `bb.app` in package.json, once bb fixes it.
+
 ## Tests
 
 ```sh
