@@ -3,7 +3,7 @@
 .light {
   color-scheme: light;
   --canvas: #d6d8df;
-  --ink: #2b3048;
+  --ink: #2a2f46;
   --primary: #2959aa;
   --primary-foreground: #d6d8df;
   --muted-foreground: color-mix(in oklch, var(--ink) 70%, var(--canvas));
@@ -57,7 +57,7 @@
 .dark {
   color-scheme: light;
   --canvas: #d6d8df;
-  --ink: #2b3048;
+  --ink: #2a2f46;
   --primary: #2959aa;
   --primary-foreground: #d6d8df;
   --muted-foreground: color-mix(in oklch, var(--ink) 70%, var(--canvas));

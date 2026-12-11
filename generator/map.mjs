@@ -196,6 +196,17 @@ const MUTED_INK_PERCENT = 70;
 /** The colour bb renders for `--muted-foreground` given this ink and canvas. */
 export const mixMuted = (ink, bg) => mixOklch(ink, bg, MUTED_INK_PERCENT / 100);
 
+// Chromium's mix can land 1 step per channel off this model (seen live on
+// GitHub Dark Default: 4.499:1 against a predicted 4.513:1), so the check
+// assumes the error falls toward the canvas.
+function roundedTowardCanvas(hex, bg) {
+  const step = (i) => {
+    const [c, b] = [parseInt(hex.slice(i, i + 2), 16), parseInt(bg.slice(i, i + 2), 16)];
+    return (c + Math.sign(b - c)).toString(16).padStart(2, "0");
+  };
+  return `#${[1, 3, 5].map(step).join("")}`;
+}
+
 /**
  * `--ink`, nudged toward black or white just enough that `--muted-foreground`
  * (ink mixed into canvas: labels, timestamps) reads at 4.5:1. The other text
@@ -204,7 +215,7 @@ export const mixMuted = (ink, bg) => mixOklch(ink, bg, MUTED_INK_PERCENT / 100);
  */
 export function readableInk(palette) {
   const { fg, bg } = palette;
-  const ok = (ink) => contrast(mixMuted(ink, bg), bg) >= TEXT_MIN;
+  const ok = (ink) => contrast(roundedTowardCanvas(mixMuted(ink, bg), bg), bg) >= TEXT_MIN;
   return ok(fg) ? fg : deepen(fg, awayFrom(bg), ok, 0.01);
 }
 
