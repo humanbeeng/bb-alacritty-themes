@@ -30,6 +30,7 @@ const entries = [];
 const lowText = [];
 const replacedAccent = [];
 const inkAdjusted = [];
+const mutedUnreachable = [];
 const fallbacks = [];
 
 for (const file of readdirSync(sourceDir).filter((f) => f.endsWith(".toml")).sort()) {
@@ -60,10 +61,11 @@ for (const file of readdirSync(sourceDir).filter((f) => f.endsWith(".toml")).sor
     replacedAccent.push(`${name} (${id}): blue ${blue} ${contrast(blue, palette.bg).toFixed(2)}:1 -> ${r.primary} ${contrast(r.primary, palette.bg).toFixed(2)}:1`);
   }
   const ink = readableInk(palette);
+  const muted = (i) => contrast(mixMuted(i, palette.bg), palette.bg);
   if (ink !== palette.fg) {
-    const muted = (i) => contrast(mixMuted(i, palette.bg), palette.bg).toFixed(2);
-    inkAdjusted.push(`${name} (${id}): ink ${palette.fg} -> ${ink}, muted text ${muted(palette.fg)}:1 -> ${muted(ink)}:1`);
+    inkAdjusted.push(`${name} (${id}): ink ${palette.fg} -> ${ink}, muted text ${muted(palette.fg).toFixed(2)}:1 -> ${muted(ink).toFixed(2)}:1`);
   }
+  if (muted(ink) < 4.5) mutedUnreachable.push(`${name} (${id}): ${muted(ink).toFixed(2)}:1 even with ink ${ink}`);
   for (const warning of palette.warnings) fallbacks.push(`${name} (${id}): ${warning}`);
 }
 
@@ -96,4 +98,5 @@ console.log(`Generated ${entries.length} themes from alacritty-theme ${commit.sl
 section("Text contrast under 4.5:1", lowText);
 section("Accent replaced (normal blue under 3:1)", replacedAccent);
 section("Ink nudged so muted text reaches 4.5:1", inkAdjusted);
+section("Muted text still under 4.5:1 (no ink can reach it on this canvas)", mutedUnreachable);
 section("Fallbacks for missing colours", fallbacks);

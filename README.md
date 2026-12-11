@@ -32,7 +32,8 @@ change `generator/map.mjs`, not the output.
 - Where that mix would leave `--muted-foreground` (labels, timestamps) under
   4.5:1, `--ink` moves toward black or white just far enough to reach it, so
   on those themes body text is a little stronger than the original
-  foreground. The generator lists each one.
+  foreground. The generator lists each one, and any theme whose canvas no
+  ink can reach 4.5:1 on.
 - `--primary`: normal blue; if it is under 3:1 on the background, the first of
   bright blue, cyan, bright cyan that reaches 3:1; failing all, blue mixed
   toward black or white until it does.

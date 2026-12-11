@@ -43,8 +43,9 @@ function toOklch(hex) {
   const A = 1.9779984951 * l - 2.428592205 * m + 0.4505937099 * s;
   const B = 0.0259040371 * l + 0.7827717662 * m - 0.808675766 * s;
   const C = Math.hypot(A, B);
-  // CSS treats an achromatic colour's hue as missing, so the mix takes the other colour's hue.
-  return { L: 0.2104542553 * l + 0.793617785 * m - 0.0040720468 * s, C, h: C < 1e-4 ? null : Math.atan2(B, A) };
+  // Chromium treats a hue under chroma 0.02 as missing (measured; the spec leaves the cutoff to
+  // engines), so the mix takes the other colour's hue. A smaller cutoff misjudges near-grey themes.
+  return { L: 0.2104542553 * l + 0.793617785 * m - 0.0040720468 * s, C, h: C < 0.02 ? null : Math.atan2(B, A) };
 }
 
 function fromOklch({ L, C, h }) {
